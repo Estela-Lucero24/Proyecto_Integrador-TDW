@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Portafolio | Desarrollo Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="encabezado navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a href="#inicio" class="marca navbar-brand">
+        <img src="img/logo.svg" alt="Firma de Estela Lucero" class="logo">
+        <span>E.L</span>
+      </a>
+      <details class="menu-movil d-lg-none">
+        <summary class="boton-menu">
+          <span>MENÚ</span>
+          <span class="icono-menu" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </summary>
+        <nav class="menu-movil-contenido" aria-label="Navegación para celular">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+            <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+            <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+      </details>
+      <nav class="navbar-collapse d-none d-lg-flex" id="menuPrincipal" aria-label="Navegación principal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="inicio py-5">
+      <div class="container">
+        <div class="row align-items-center justify-content-center g-4">
+          <div class="col-12 col-md-8 inicio-contenido text-center text-md-start">
+            <h1>Hola, soy Estela Lucero</h1>
+            <p>Estudiante de Desarrollo Web. Estoy dando mis primeros pasos en este campo y aquí comparto algunos proyectos realizados durante la cursada.</p>
+          </div>
+          <div class="col-12 col-md-4 text-center">
+            <img src="./img/fotis.jpg" alt="Foto de Estela Lucero" class="foto-perfil img-fluid">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="seccion container my-5 p-4">
+      <h2 class="mb-3">Sobre mí</h2>
+      <p class="mb-0">Me apasiona aprender cosas nuevas y explorar temas diversos. Mi interés por la informática me motiva a seguir capacitándome y creciendo en este rubro. En mi tiempo libre disfruto hacer actividad física, ver películas, escuchar música y viajar. Soy madre y abuela de dos hermosos nenes; también disfruto cuidar mis plantas y compartir tiempo con mis mascotas.</p>
+    </section>
+
+
+    <section id="habilidades" class="seccion container my-5 p-4">
+      <h2 class="mb-3">Habilidades</h2>
+      <ul class="lista-habilidades row row-cols-1 row-cols-sm-2 g-3">
+        <li class="col"><span>HTML5: estructura de páginas</span></li>
+        <li class="col"><span>CSS3: estilos y diseño adaptable</span></li>
+        <li class="col"><span>JavaScript: primeros conceptos</span></li>
+        <li class="col"><span>Bootstrap: maquetado responsive</span></li>
+      </ul>
+    </section>
+
+    <section id="proyectos" class="seccion container my-5 p-4">
+      <h2 class="mb-4">Proyectos de la cursada</h2>
+      <div class="row row-cols-1 row-cols-md-2 g-4">
+        <article class="col">
+          <div class="tarjeta-proyecto card h-100">
+            <img src="./img/lemon-pie.jpeg" class="project-image card-img-top" alt="Imagen de Lemon Pie">
+            <div class="card-body">
+              <h3 class="card-title">Lemon Pie</h3>
+              <p class="card-text">Este proyecto fue el primer paso en la estructura HTML, se trabajaron títulos, listas e incorporación de imágenes.</p>
+              <a class="btn btn-acento" href="https://github.com/Estela-Lucero24/Clase-3--TP-lemon-pie" target="_blank">Ver</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="col">
+          <div class="tarjeta-proyecto card h-100">
+            <img src="./img/CVbatman.png" class="project-image card-img-top" alt="Imagen de CV-Batman">
+            <div class="card-body">
+              <h3 class="card-title">CV-Batman</h3>
+              <p class="card-text">Diseñé un currículum con temática de Batman y aprendí a organizar su contenido y darle estilo con CSS.</p>
+              <a class="btn btn-acento" href="https://github.com/Estela-Lucero24/clase-4-batman" target="_blank">Ver</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="col">
+          <div class="tarjeta-proyecto card h-100">
+            <img src="./img/super.png" class="project-image card-img-top" alt="Imagen de Superhéroes">
+            <div class="card-body">
+              <h3 class="card-title">Superhéroes</h3>
+              <p class="card-text">Se crearon tarjetas con imágenes y textos, se ubicaron los elementos usando CSS.</p>
+              <a class="btn btn-acento" href="https://github.com/Estela-Lucero24/Clase-6-tarjetas_Superh-roes" target="_blank">Ver</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="col">
+          <div class="tarjeta-proyecto card h-100">
+            <img src="./img/petshop.jpeg" class="project-image card-img-top" alt="Imagen de PetShop">
+            <div class="card-body">
+              <h3 class="card-title">PetShop</h3>
+              <p class="card-text">Se usó HTML y CSS para adaptar la página a distintos tamaños de pantalla; a esto se le llama diseño responsive.</p>
+              <a class="btn btn-acento" href="https://github.com/Estela-Lucero24/PetShop-entregable" target="_blank">Ver</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="col">
+          <div class="tarjeta-proyecto card h-100">
+            <img src="./img/pizza.jpeg" class="project-image card-img-top" alt="Imagen de Pizza">
+            <div class="card-body">
+              <h3 class="card-title">Pizza</h3>
+              <p class="card-text">Se trabajó con Flexbox, un sistema de cajas de CSS que permite distribuir y alinear los elementos de forma flexible dentro de un contenedor.</p>
+              <a class="btn btn-acento" href="https://github.com/Estela-Lucero24/Pr-ctico-Pizza" target="_blank">Ver</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="col">
+          <div class="tarjeta-proyecto card h-100">
+            <img src="./img/gameshop.jpeg" class="project-image card-img-top" alt="Imagen de Game-Shop">
+            <div class="card-body">
+              <h3 class="card-title">Game-Shop</h3>
+              <p class="card-text">Esta es una página de tienda de videojuegos y accesorios como práctica de maquetado web mas avanzado.</p>
+              <a class="btn btn-acento" href="https://github.com/Estela-Lucero24/Simulacro-Parcial-2---TDW" target="_blank">Ver</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion container my-5 p-4">
+      <h2>Contacto</h2>
+      <p>Correo: <a href="mailto:estela.lucero@gmail.com">estela.lucero@gmail.com</a></p>
+      <div class="redes">
+        <a href="https://github.com/Estela-Lucero24" target="_blank">
+          <i class="fa-brands fa-github"></i> Mi perfil en GitHub
+        </a>
+        <a href="https://linkedin.com/in/tu-usuario" target="_blank">
+          <i class="fa-brands fa-linkedin"></i> Mi perfil en LinkedIn
+        </a>
+        <a href="https://www.instagram.com/tu_usuario/" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-instagram"></i> Instagram
+        </a>
+        <a href="https://www.facebook.com/tu_usuario" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-facebook"></i> Facebook
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Trabajo Final Integrador - Desarrollo Web (UNLPam)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
